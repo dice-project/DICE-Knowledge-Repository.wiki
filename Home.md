@@ -1,19 +1,19 @@
-DICE IDE
+# DICE IDE
 
-Short Description: 
+## Short Description: 
 The DICE IDE is an integrated environment for MDE where a designer can create models to describe data-intensive applications and their underpinning technology stack. The IDE integrates the execution of the different DICE tools, in order to minimize learning curves and simplify adoption. It is based on Eclipse Neon 4.6 which is a de-facto standard for the creation of software engineering models based on the MDE approach.
-Documentation: 
+### Documentation: 
 D1.5 DICE framework - Initial version
 D1.6 DICE framework - Final version http://www.dice-h2020.eu/deliverables/
-Tutorial: 
+### Tutorial: 
 https://github.com/dice-project/DICE-Platform/blob/master/README.md 
-Video: 
+### Video: 
 Not available
-Source code:  
+### Source code:  
 https://github.com/dice-project/DICE-Platform
-Licence: 
+### Licence: 
 Open source
-Contact:
+### Contact:
 Marc Gil (mgil@prodevelop.es)
 
 DICE Tools 
