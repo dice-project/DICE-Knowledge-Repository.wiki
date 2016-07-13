@@ -65,7 +65,7 @@
 | **Video**| _Not Available_ |
 | **Source code** | <ul><li>https://github.com/deib-polimi/diceH2020-space4cloudsWS</li><li>https://github.com/deib-polimi/diceH2020-space4cloud-webGUI</li></ul> |
 | **Licence**| Apache 2  |
-| **Contact**| <ul><li>Danilo Ardagna (danilo.ardagna@polimi.it)</li><li>Eugenio Gianniti (eugenio.gianniti@polimi.it)</li></ul> |
+| **Contact**| <ul><li>Danilo Ardagna (danilo.ardagna[at]polimi.it)</li><li>Eugenio Gianniti (eugenio.gianniti[at]polimi.it)</li></ul> |
 
 ## Monitoring Tool 
 | Items | Contents | 
@@ -131,7 +131,7 @@
 | **Video**| In DICE google drive /Y1-Review |
 | **Source code** | https://github.com/dice-project/DICE-Configuration-BO4CO  |
 | **Licence**| Dual Licence - BSD 3-clause  |
-| **Contact**| <ul><li>Pooyan Jamshidi (p.jamshidi[at]imperial.ac.uk)</li><li>Giuliano Casale (g.casale@imperial.ac.uk)</li></ul> |
+| **Contact**| <ul><li>Pooyan Jamshidi (p.jamshidi[at]imperial.ac.uk)</li><li>Giuliano Casale (g.casale[at]imperial.ac.uk)</li></ul> |
 
 ## Fault Injection Tool 
 | Items | Contents | 
