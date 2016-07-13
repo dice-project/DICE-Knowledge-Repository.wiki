@@ -1,10 +1,8 @@
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
-
+[DICE IDE](#ide)  
+[DICE Tools](#tools)  
+  
+<a name="ide"/>
 # DICE IDE
 
 | Items | Contents | 
@@ -17,6 +15,7 @@
 | **Licence**|  Open source |
 | **Contact**|Marc Gil (mgil[at]prodevelop.es) |
 
+<a name="tools"/>
 # DICE Tools 
 ## UML Profile 
 | Items | Contents | 
