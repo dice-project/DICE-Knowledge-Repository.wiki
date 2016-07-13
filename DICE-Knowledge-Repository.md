@@ -37,10 +37,8 @@
 ## Verification Tool 
 | Items | Contents | 
 | --- | --- | --- |
-| **Short Description** | DICE Verification Tool allows designers to evaluate their design against user-defined properties, in particular safety ones, such as reachability of undesired configurations of the system which might be caused by the effect of node failures or by the incorrect design of timing constraints.
-The verification process allows the DIA designer to perform verification tasks using a lightweight approach. DICE Verification Tool fosters an approach whereby formal verification is launched through interfaces that hide the complexity of the underlying models and engines. These interfaces allow the user to easily produce the formal model to be verified and the properties to be checked without the need of high technical expertise. | 
-| **Documentation** | D3.5 - DICE verification tools - Initial version at http://www.dice-h2020.eu/deliverables/
-The document provides an architectural and behavioural description of the tool, shows the model-to-model transformations required to translate a description of a DIA topology into a model which undergoes verification and a first relevant class of properties to verify. Finally, it provides an initial demonstrator of the tools which implements this translation.  |
+| **Short Description** | DICE Verification Tool allows designers to evaluate their design against user-defined properties, in particular safety ones, such as reachability of undesired configurations of the system which might be caused by the effect of node failures or by the incorrect design of timing constraints. The verification process allows the DIA designer to perform verification tasks using a lightweight approach. DICE Verification Tool fosters an approach whereby formal verification is launched through interfaces that hide the complexity of the underlying models and engines. These interfaces allow the user to easily produce the formal model to be verified and the properties to be checked without the need of high technical expertise. | 
+| **Documentation** | D3.5 - DICE verification tools - Initial version at http://www.dice-h2020.eu/deliverables/ The document provides an architectural and behavioural description of the tool, shows the model-to-model transformations required to translate a description of a DIA topology into a model which undergoes verification and a first relevant class of properties to verify. Finally, it provides an initial demonstrator of the tools which implements this translation.  |
 | **Tutorial** | _Not Available_ | 
 | **Video**| _Not Available_ |
 | **Source code** | https://github.com/dice-project/DICE-Verification  |
@@ -65,19 +63,15 @@ The document provides an architectural and behavioural description of the tool, 
 | **Documentation** | D3.8.  DICE Optimization Tools — Initial Version |
 | **Tutorial** | _Not Available_ | 
 | **Video**| _Not Available_ |
-| **Source code** | https://github.com/deib-polimi/diceH2020-space4cloudsWS
-https://github.com/deib-polimi/diceH2020-space4cloud-webGUI |
+| **Source code** | <ul><li>https://github.com/deib-polimi/diceH2020-space4cloudsWS</li><li>https://github.com/deib-polimi/diceH2020-space4cloud-webGUI</li></ul> |
 | **Licence**| Apache 2  |
-| **Contact**| Danilo Ardagna (danilo.ardagna@polimi.it)
-Eugenio Gianniti (eugenio.gianniti@polimi.it) |
+| **Contact**| <ul><li>Danilo Ardagna (danilo.ardagna@polimi.it)</li><li>Eugenio Gianniti (eugenio.gianniti@polimi.it)</li></ul> |
 
 ## Monitoring Tool 
 | Items | Contents | 
 | --- | --- | --- |
 | **Short Description** | DICE monitoring platform (DMon) collects, stores, indexes and visualizes monitoring data in real-time from applications running on Big Data frameworks. It supports DevOps professionals with iterative quality enhancements of the source code and with the optimisation of the deployment environment. Leveraging on Elastic.co’s open source technology stack, DMon is a fully distributed, highly available and horizontally scalable platform. All the core components of the platform have been wrapped in microservices accessible through HTTP RESTful APIs for an easy control. DMon is able to monitor both the infrastructure (memory, CPU, disk, network etc.) and multiple Big Data frameworks, currently supported being Apache HDFS, YARN, Spark, Storm and MongoDB. The core components of the platform (Elasticsearch, Logstash, Kibana) and the node components running on the monitored cluster are easily controlled thanks to a Web-based user interface that backs up the DMon controller RESTful service. Visualization of collected data is fully customizable and can be structured in multiple dashboards based on your needs, or tailored to specific roles in your organization, such as administrator, quality assurance engineer or software architect. | 
-| **Documentation** | https://github.com/dice-project/DICE-Monitoring/tree/master/src
-and
-http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/02/D4.1_Monitoring-and-data-warehousing-tools-Initial-version.pdf |
+| **Documentation** |  <ul><li>https://github.com/dice-project/DICE-Monitoring/tree/master/src</li><li>http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/02/D4.1_Monitoring-and-data-warehousing-tools-Initial-version.pdf</li></ul>|
 | **Tutorial** | _Not Available_ | 
 | **Video**| 
 https://drive.google.com/open?id=0B5xg7vkGTDqmTDY5Z25ubnhsTWM 
@@ -101,7 +95,7 @@ https://github.com/dice-project/DICE-Monitoring
 ## Trace Checking Tool 
 | Items | Contents | 
 | --- | --- | --- |
-| **Short Description** | Trace checking is an approach for the analysis of system executions, that are recorded as sequences of timestamped events, to establish whether a certain property (usually expressed in temporal logic) is satisfied.      Trace checking tool is employed to extract information that is not available from standard monitoring platforms whereas this information is specific of the modeling used for verification in DICE. The collected data is used to assess the validity of the results obtained at design time with the verification tool. | 
+| **Short Description** | Trace checking is an approach for the analysis of system executions, that are recorded as sequences of timestamped events, to establish whether a certain property (usually expressed in temporal logic) is satisfied. Trace checking tool is employed to extract information that is not available from standard monitoring platforms whereas this information is specific of the modeling used for verification in DICE. The collected data is used to assess the validity of the results obtained at design time with the verification tool. | 
 | **Documentation** | D4.3 - Quality anomaly detection and trace checking tools - Initial version |
 | **Tutorial** | _Not Available_ | 
 | **Video**| _Not Available_ |
@@ -136,14 +130,11 @@ https://github.com/dice-project/DICE-Monitoring
 | --- | --- | --- |
 | **Short Description** | The Configuration optimization tool automatically tune the configuration parameters of data intensive applications (DIA). DIAs (e.g., Oryx2) are developed with several technologies (e.g., Apache Storm, Hadoop, Spark, Cassandra) each of which has typically dozens of configurable parameters that should be carefully tuned in order to perform optimally. CO tool enables end users of such application to auto-tune their application in order to get the best performance. CO is already integrated with DICE delivery tools (including deployment service and continuous integration) as well as DICE monitoring platform. | 
 | **Documentation** | https://github.com/dice-project/DICE-Configuration-BO4CO |
-| **Tutorial** | http://www.slideshare.net/pooyanjamshidi/transfer-learning-for-optimal-configuration-of-big-data-software
-http://www.slideshare.net/pooyanjamshidi/configuration-optimization-tool
-http://www.slideshare.net/pooyanjamshidi/configuration-optimization-for-big-data-software
- | 
+| **Tutorial** | <ul><li>http://www.slideshare.net/pooyanjamshidi/transfer-learning-for-optimal-configuration-of-big-data-software</li><li>http://www.slideshare.net/pooyanjamshidi/configuration-optimization-tool</li><li>http://www.slideshare.net/pooyanjamshidi/configuration-optimization-for-big-data-software</li></ul>| 
 | **Video**| In DICE google drive /Y1-Review |
 | **Source code** | https://github.com/dice-project/DICE-Configuration-BO4CO  |
 | **Licence**| Dual Licence - BSD 3-clause  |
-| **Contact**| Pooyan Jamshidi (p.jamshidi[at]imperial.ac.uk) Giuliano Casale (g.casale@imperial.ac.uk) |
+| **Contact**| <ul><li>Pooyan Jamshidi (p.jamshidi[at]imperial.ac.uk)</li><li>Giuliano Casale (g.casale@imperial.ac.uk)</li></ul> |
 
 ## Fault Injection Tool 
 | Items | Contents | 
