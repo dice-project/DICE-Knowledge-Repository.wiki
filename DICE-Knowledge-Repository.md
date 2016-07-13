@@ -1,6 +1,18 @@
-##### Table of Contents  
+# Table of Contents  
 [DICE IDE](#ide)  
 [DICE Tools](#tools)  
+* [UML Profile](#profile)
+* [Delivery Tool](#delivery)
+* [Verification Tool](#verification)
+* [Simulation Tool](#simulation)
+* [Optimization Tool](#optimization)
+* [Monitoring Tool](#monitoring)
+* [Anomaly Detection Tool](#anomaly)
+* [Trace Checking Tool](#trace)
+* [Enhancement Tool](#enhancement)
+* [Quality Testing Tool](#quality)
+* [Configuration Optimization Tool](#configuration)
+* [Fault Injection Tool](#fault)
   
 <a name="ide"/>
 # DICE IDE
@@ -17,6 +29,7 @@
 
 <a name="tools"/>
 # DICE Tools 
+<a name="profile"/>
 ## UML Profile 
 | Items | Contents | 
 | --- | --- | --- |
@@ -28,7 +41,7 @@
 | **Licence**| Open source  |
 | **Contact**| José Merseguer (jmerse[at]unizar.es) |
 
-
+<a name="delivery"/>
 ## Delivery Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -40,6 +53,7 @@
 | **Licence**| BSD 3-clause |
 | **Contact**| Matej Artac (matej.artac[at]xlab.si) |
 
+<a name="verification"/>
 ## Verification Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -51,6 +65,7 @@
 | **Licence**| _Not Available_ |
 | **Contact**| Matteo Rossi (matteo.rossi[at]politecnico.it) |
 
+<a name="simulation"/>
 ## Simulation Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -62,6 +77,7 @@
 | **Licence**| Open Source  |
 | **Contact**| José Merseguer (jmerse[at]unizar.es) |
 
+<a name="optimization"/>
 ## Optimization Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -73,6 +89,7 @@
 | **Licence**| Apache 2  |
 | **Contact**| <ul><li>Danilo Ardagna (danilo.ardagna[at]polimi.it)</li><li>Eugenio Gianniti (eugenio.gianniti[at]polimi.it)</li></ul> |
 
+<a name="monitoring"/>
 ## Monitoring Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -84,6 +101,7 @@
 | **Licence**| Apache 2  |
 | **Contact**| Gabriel Iuhasz (iuhasz.gabriel[at]e-uvt.ro)  |
 
+<a name="anomaly"/>
 ## Anomaly Detection Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -95,6 +113,7 @@
 | **Licence**| _Not Available_  |
 | **Contact**| Gabriel Iuhasz (iuhasz.gabriel[at]e-uvt.ro)  |
 
+<a name="trace"/>
 ## Trace Checking Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -106,6 +125,7 @@
 | **Licence**| _Not Available_  |
 | **Contact**| _Not Available_ |
 
+<a name="enhancement"/>
 ## Enhancement Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -117,6 +137,7 @@
 | **Licence**| BSD 3-clause  |
 | **Contact**| Chen Li (chen.li1[at]imperial.ac.uk) |
 
+<a name="quality"/>
 ## Quality Testing Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -128,6 +149,7 @@
 | **Licence**| _Not Available_  |
 | **Contact**| Tatiana Ustinova (t.ustinova[at]imperial.ac.uk) |
 
+<a name="configuration"/>
 ## Configuration Optimization Tool 
 | Items | Contents | 
 | --- | --- | --- |
@@ -139,6 +161,7 @@
 | **Licence**| Dual Licence - BSD 3-clause  |
 | **Contact**| <ul><li>Pooyan Jamshidi (p.jamshidi[at]imperial.ac.uk)</li><li>Giuliano Casale (g.casale[at]imperial.ac.uk)</li></ul> |
 
+<a name="fault"/>
 ## Fault Injection Tool 
 | Items | Contents | 
 | --- | --- | --- |
