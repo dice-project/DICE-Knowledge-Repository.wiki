@@ -22,7 +22,7 @@ A high-level overview of the DICE framework is shown in the figure below. This f
 
 * **DICE IDE**: an integrated development environment to accelerate coding, design and application prototyping based on the DICE Profile for UML and the DICE Methodology;
 
-*** Quality analysis tools**: a set of tools for quality analysis during the early-stage of application design via simulation, verification and optimization methods;
+* ** Quality analysis tools**: a set of tools for quality analysis during the early-stage of application design via simulation, verification and optimization methods;
 
 * **Feedback and  Iterative Enhancement tools**: a monitoring platform tailored to Big Data technologies and coupled with tools that will continuously detect quality anomalies that affect the application design and explain how the data-intensive application utilizes resources;
 
