@@ -1,4 +1,5 @@
 # Table of Contents  
+[Introduction](#introduction)
 [DICE IDE](#ide)  
 [DICE Tools](#tools)  
 * [UML Profile](#profile)
@@ -13,6 +14,9 @@
 * [Quality Testing Tool](#quality)
 * [Configuration Optimization Tool](#configuration)
 * [Fault Injection Tool](#fault)
+
+<a name="introduction"/>
+# Introduction
   
 <a name="ide"/>
 # DICE IDE
