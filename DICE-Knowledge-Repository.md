@@ -1,5 +1,5 @@
 # Table of Contents  
-[Introduction](#introduction)
+[Introduction](#introduction)  
 [DICE IDE](#ide)  
 [DICE Tools](#tools)  
 * [UML Profile](#profile)
