@@ -28,7 +28,7 @@ A high-level overview of the DICE framework is shown in the figure below. This f
 
 * **Continuous Delivery and Testing  tools**: a set of tools and methods supporting delivery on private and  public  clouds via a TOSCA-compliant3deployment tool, optimal application configuration, continuous integration, and quality testing.
 
-[Figure to be inserted here]
+![DICE Framework](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/07/DICE-Framework.png)
 
 The above architectural components are further break down in several tools, each one belonging to one of two categories:
 
