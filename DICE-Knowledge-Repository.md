@@ -173,7 +173,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Enhancement-FG   |
 | **Licence**| BSD 3-clause  |
-| **Contact**| Chen Li (chen.li1[at]imperial.ac.uk) |
+| **Contact**| <ul><li>Chen Li (chen.li1[at]imperial.ac.uk)</li><li>Giuliano Casale (g.casale[at]imperial.ac.uk)</li></ul> |
+
 
 <a name="quality"/>
 ## Quality Testing Tool 
