@@ -101,7 +101,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Verification  |
 | **Licence**| Apache 2 |
-| **Contact**| <ul><li> Matteo Rossi (matteo.rossi[at]polimi.it) </li> <li>Francesco Marconi (francesco.marconi[at]polim.it) </li> <li>Marcello Maria Bersani (marcellomaria.bersani[at]polimi.it)</li></ul> |
+| **Contact**| <ul><li>Francesco Marconi (francesco.marconi[at]polimi.it) </li> <li>Marcello Maria Bersani (marcellomaria.bersani[at]polimi.it)</li> <li> Matteo Rossi (matteo.rossi[at]polimi.it) </li>  </ul> |
 
 <a name="simulation"/>
 ## Simulation Tool 
@@ -161,7 +161,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Trace-Checking |
 | **Licence**| Apache 2  |
-| **Contact**| <ul> <li>Marcello Maria Bersani (marcellomaria.bersani[at]polimi.it)</li> <li> Matteo Rossi (matteo.rossi[at]polimi.it) </li> <li>Francesco Marconi (francesco.marconi[at]polim.it) </li> </ul> |
+| **Contact**| <ul> <li>Marcello Maria Bersani (marcellomaria.bersani[at]polimi.it)</li> <li> Matteo Rossi (matteo.rossi[at]polimi.it) </li> <li>Francesco Marconi (francesco.marconi[at]polimi.it) </li> </ul> |
 
 <a name="enhancement"/>
 ## Enhancement Tool 
