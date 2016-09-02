@@ -194,9 +194,9 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | The Configuration optimization tool automatically tune the configuration parameters of data intensive applications (DIA). DIAs (e.g., Oryx2) are developed with several technologies (e.g., Apache Storm, Hadoop, Spark, Cassandra) each of which has typically dozens of configurable parameters that should be carefully tuned in order to perform optimally. CO tool enables end users of such application to auto-tune their application in order to get the best performance. CO is already integrated with DICE delivery tools (including deployment service and continuous integration) as well as DICE monitoring platform. | 
 | **Documentation** | https://github.com/dice-project/DICE-Configuration-BO4CO |
 | **Tutorial** | <ul><li>http://www.slideshare.net/pooyanjamshidi/transfer-learning-for-optimal-configuration-of-big-data-software</li><li>http://www.slideshare.net/pooyanjamshidi/configuration-optimization-tool</li><li>http://www.slideshare.net/pooyanjamshidi/configuration-optimization-for-big-data-software</li></ul>| 
-| **Video**| In DICE google drive /Y1-Review |
+| **Video**| Coming Soon |
 | **Source code** | https://github.com/dice-project/DICE-Configuration-BO4CO  |
-| **Licence**| Dual Licence - BSD 3-clause  |
+| **Licence**| Dual Licence - commercial and BSD 3-clause  |
 | **Contact**| <ul><li>Pooyan Jamshidi (p.jamshidi[at]imperial.ac.uk)</li><li>Giuliano Casale (g.casale[at]imperial.ac.uk)</li></ul> |
 
 <a name="fault"/>
