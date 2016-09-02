@@ -97,11 +97,11 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | DICE Verification Tool allows designers to evaluate their design against user-defined properties, in particular safety ones, such as reachability of undesired configurations of the system which might be caused by the effect of node failures or by the incorrect design of timing constraints. The verification process allows the DIA designer to perform verification tasks using a lightweight approach. DICE Verification Tool fosters an approach whereby formal verification is launched through interfaces that hide the complexity of the underlying models and engines. These interfaces allow the user to easily produce the formal model to be verified and the properties to be checked without the need of high technical expertise. | 
 | **Documentation** | D3.5 - DICE verification tools - Initial version at http://www.dice-h2020.eu/deliverables/ The document provides an architectural and behavioural description of the tool, shows the model-to-model transformations required to translate a description of a DIA topology into a model which undergoes verification and a first relevant class of properties to verify. Finally, it provides an initial demonstrator of the tools which implements this translation.  |
-| **Tutorial** | _Coming Soon_ | 
+| **Tutorial** | https://github.com/dice-project/DICE-Verification/wiki/Getting-Started | 
 | **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Verification  |
-| **Licence**| _Coming Soon_ |
-| **Contact**| Matteo Rossi (matteo.rossi[at]politecnico.it) |
+| **Licence**| Apache 2 |
+| **Contact**| <ul><li> Matteo Rossi (matteo.rossi[at]polimi.it) </li> <li>Francesco Marconi (francesco.marconi[at]polim.it) </li> <li>Marcello Maria Bersani (marcellomaria.bersani[at]polimi.it)</li></ul> |
 
 <a name="simulation"/>
 ## Simulation Tool 
