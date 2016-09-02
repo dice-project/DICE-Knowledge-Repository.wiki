@@ -60,7 +60,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | The DICE IDE is an integrated environment for MDE where a designer can create models to describe data-intensive applications and their underpinning technology stack. The IDE integrates the execution of the different DICE tools, in order to minimize learning curves and simplify adoption. It is based on Eclipse Neon 4.6 which is a de-facto standard for the creation of software engineering models based on the MDE approach. | 
 | **Documentation** | <ul><li>D1.5 DICE framework - Initial version</li><li>D1.6 DICE framework - Final version http://www.dice-h2020.e/deliverables/</li></ul>|
 | **Tutorial** | https://github.com/dice-project/DICE-Platform/blob/master/README.md    | 
-| **Video**| _Not available_ |
+| **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Platform |
 | **Licence**|  Open source |
 | **Contact**|Marc Gil (mgil[at]prodevelop.es) |
@@ -86,7 +86,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | DICE delivery tools enable a simple way to continuously deploy data intensive applications in a testbed. Starting up Big Data clusters for running applications such as Storm is a matter of executing a TOSCA YAML document. The tools consist of a deployment service, which is complete with a web user interface and command line interface, and a DICE technology library. They can be used for experimenting with various setups of Big Data technology without the need to spend effort on manually installing and configuring the cluster. We have also designed the tools to work well in a Continuous Integration workflow, where they assist with the quality assurance of the data intensive applications being developed. | 
 | **Documentation** | https://github.com/dice-project/DICE-Deployment-Service/blob/master/README.md  |
 | **Tutorial** | https://github.com/dice-project/DICE-Deployment-Service/blob/master/doc/UserGuide.md | 
-| **Video**| _Not Available_ |
+| **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Deployment-Service  |
 | **Licence**| BSD 3-clause |
 | **Contact**| Matej Artac (matej.artac[at]xlab.si) |
@@ -97,10 +97,10 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | DICE Verification Tool allows designers to evaluate their design against user-defined properties, in particular safety ones, such as reachability of undesired configurations of the system which might be caused by the effect of node failures or by the incorrect design of timing constraints. The verification process allows the DIA designer to perform verification tasks using a lightweight approach. DICE Verification Tool fosters an approach whereby formal verification is launched through interfaces that hide the complexity of the underlying models and engines. These interfaces allow the user to easily produce the formal model to be verified and the properties to be checked without the need of high technical expertise. | 
 | **Documentation** | D3.5 - DICE verification tools - Initial version at http://www.dice-h2020.eu/deliverables/ The document provides an architectural and behavioural description of the tool, shows the model-to-model transformations required to translate a description of a DIA topology into a model which undergoes verification and a first relevant class of properties to verify. Finally, it provides an initial demonstrator of the tools which implements this translation.  |
-| **Tutorial** | _Not Available_ | 
-| **Video**| _Not Available_ |
+| **Tutorial** | _Coming Soon_ | 
+| **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Verification  |
-| **Licence**| _Not Available_ |
+| **Licence**| _Coming Soon_ |
 | **Contact**| Matteo Rossi (matteo.rossi[at]politecnico.it) |
 
 <a name="simulation"/>
@@ -121,8 +121,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The optimization tool allows the DICE architect to assess the performance and minimize the deployment cost of data-intensive applications against user-defined properties, in particular meeting of deadlines under different levels of cluster congestion. The input is a DICE DDSM model, enriched with the SLAs to be achieved and a description of the execution environment (e.g., list of candidate providers, list of virtual machine types, etc.). The optimization consists in finding the less expensive cluster configuration able to guarantee the application jobs to be executed before a user defined deadline. The architect can analyze the application behavior under different conditions.  For example, she can study pros and cons of public clouds versus private cloud in terms of execution costs.  | 
 | **Documentation** | D3.8.  DICE Optimization Tools — Initial Version |
-| **Tutorial** | _Not Available_ | 
-| **Video**| _Not Available_ |
+| **Tutorial** | _Coming Soon_ | 
+| **Video**| _Coming Soon_ |
 | **Source code** | <ul><li>https://github.com/deib-polimi/diceH2020-space4cloudsWS</li><li>https://github.com/deib-polimi/diceH2020-space4cloud-webGUI</li></ul> |
 | **Licence**| Apache 2  |
 | **Contact**| <ul><li>Danilo Ardagna (danilo.ardagna[at]polimi.it)</li><li>Eugenio Gianniti (eugenio.gianniti[at]polimi.it)</li></ul> |
@@ -133,7 +133,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | DICE monitoring platform (DMon) collects, stores, indexes and visualizes monitoring data in real-time from applications running on Big Data frameworks. It supports DevOps professionals with iterative quality enhancements of the source code and with the optimisation of the deployment environment. Leveraging on Elastic.co’s open source technology stack, DMon is a fully distributed, highly available and horizontally scalable platform. All the core components of the platform have been wrapped in microservices accessible through HTTP RESTful APIs for an easy control. DMon is able to monitor both the infrastructure (memory, CPU, disk, network etc.) and multiple Big Data frameworks, currently supported being Apache HDFS, YARN, Spark, Storm and MongoDB. The core components of the platform (Elasticsearch, Logstash, Kibana) and the node components running on the monitored cluster are easily controlled thanks to a Web-based user interface that backs up the DMon controller RESTful service. Visualization of collected data is fully customizable and can be structured in multiple dashboards based on your needs, or tailored to specific roles in your organization, such as administrator, quality assurance engineer or software architect. | 
 | **Documentation** |  <ul><li>https://github.com/dice-project/DICE-Monitoring/wiki</li><li>http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/02/D4.1_Monitoring-and-data-warehousing-tools-Initial-version.pdf</li></ul>|
-| **Tutorial** | _Not Available_ | 
+| **Tutorial** | _Coming Soon_ | 
 | **Video**| https://drive.google.com/open?id=0B5xg7vkGTDqmTDY5Z25ubnhsTWM|
 | **Source code** | https://github.com/dice-project/DICE-Monitoring  |
 | **Licence**| Apache 2  |
@@ -144,24 +144,24 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | Items | Contents | 
 | --- | --- | --- |
 | **Short Description** | The anomaly detection tool will reason on the base of black box and machine learning models constructed from the monitoring data. In order to models able to detect not only point anomalies but also contextual anomalies, the tool will select a subset of data features from the Monitoring Platform to train and validate a predictive model, which is later stored in Monitoring Platform itself. The predictive models are then used to detect contextual anomalies in real-time monitoring data streams. A second use case supported by the anomaly detection tool is the analysis of monitoring data based on two different versions of DICE application, thus detecting anomalies introduced by latest code changes. | 
-| **Documentation** | _Not Available_ |
-| **Tutorial** | _Not Available_ | 
-| **Video**| _Not Available_ |
-| **Source code** | _Not Available_ |
-| **Licence**| _Not Available_  |
+| **Documentation** | _Coming Soon_ |
+| **Tutorial** | _Coming Soon_ | 
+| **Video**| _Coming Soon_ |
+| **Source code** | _Coming Soon_ |
+| **Licence**| _Coming Soon_  |
 | **Contact**| Gabriel Iuhasz (iuhasz.gabriel[at]e-uvt.ro)  |
 
 <a name="trace"/>
 ## Trace Checking Tool 
 | Items | Contents | 
 | --- | --- | --- |
-| **Short Description** | Trace checking is an approach for the analysis of system executions, that are recorded as sequences of timestamped events, to establish whether a certain property (usually expressed in temporal logic) is satisfied. Trace checking tool is employed to extract information that is not available from standard monitoring platforms whereas this information is specific of the modeling used for verification in DICE. The collected data is used to assess the validity of the results obtained at design time with the verification tool. | 
+| **Short Description** | Trace checking is an approach for the analysis of system executions, that are recorded as sequences of timestamped events, to establish whether a certain property (usually expressed in temporal logic) is satisfied. Trace checking tool is employed to extract information that is Coming Soon from standard monitoring platforms whereas this information is specific of the modeling used for verification in DICE. The collected data is used to assess the validity of the results obtained at design time with the verification tool. | 
 | **Documentation** | D4.3 - Quality anomaly detection and trace checking tools - Initial version |
-| **Tutorial** | _Not Available_ | 
-| **Video**| _Not Available_ |
-| **Source code** | _Not Available_ |
-| **Licence**| _Not Available_  |
-| **Contact**| _Not Available_ |
+| **Tutorial** | _Coming Soon_ | 
+| **Video**| _Coming Soon_ |
+| **Source code** | _Coming Soon_ |
+| **Licence**| _Coming Soon_  |
+| **Contact**| _Coming Soon_ |
 
 <a name="enhancement"/>
 ## Enhancement Tool 
@@ -169,8 +169,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The Enhancement Tools are the main tool to close the loop between runtime (monitoring data) and design time (models and tools). They feature the correlation between monitoring data to find the existence of different abstractions between design concepts and runtime measurements. They also provide the initial parameters for the Simulation tools and optimization tools from monitoring data and detect the anti-patterns in the application design. | 
 | **Documentation** | https://github.com/dice-project/DICE-Enhancement-FG/wiki   |
-| **Tutorial** | _Not Available_ | 
-| **Video**| _Not Available_ |
+| **Tutorial** | _Coming Soon_ | 
+| **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Enhancement-FG   |
 | **Licence**| BSD 3-clause  |
 | **Contact**| Chen Li (chen.li1[at]imperial.ac.uk) |
@@ -180,11 +180,11 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | Items | Contents | 
 | --- | --- | --- |
 | **Short Description** | This is a suite of tools to help stress testing data-intensive applications based on technologies such as Hadoop/MapReduce, Storm and Cassandra. The idea is to put the developer in condition to run basic load tests on the application throughout the development cycle, in order to support the activities of configuration optimization and anomaly detection across software versions. An initial release of this tool is set for February 2017. | 
-| **Documentation** | _Not Available_ |
-| **Tutorial** | _Not Available_ | 
-| **Video**| _Not Available_ |
-| **Source code** | _Not Available_ |
-| **Licence**| _Not Available_  |
+| **Documentation** | _Coming Soon_ |
+| **Tutorial** | _Coming Soon_ | 
+| **Video**| _Coming Soon_ |
+| **Source code** | _Coming Soon_ |
+| **Licence**| _Coming Soon_  |
 | **Contact**| Tatiana Ustinova (t.ustinova[at]imperial.ac.uk) |
 
 <a name="configuration"/>
@@ -205,8 +205,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The DICE Fault Injection Tool has been developed to generate faults  within Virtual Machines and at the Cloud Provider Level. The FIT provides the ability for a user to generate faults at the VM level  and an administrator at a cloud level. The purpose of the FIT is to allow cloud platform owners /Application VM owners  a means to test the resiliency of a cloud installation as an application target. With this approach, the designers can use robust testing, showing where to harden the application before it reaches a commercial environment and allows a user/application owner to test and understand their application design/ deployment in the event of a cloud failure or outage. Thus allowing for the mitigation of risk in advance of a cloud based deployment. This tool will assist developers and cloud operators in offering their best services to all customers and simplify testing within the DevOps paradigm.  | 
 | **Documentation** |  https://github.com/dice-project/DICE-Fault-Injection-Tool/blob/master/README.md  |
-| **Tutorial** | _Not Available_ | 
-| **Video**| _Not Available_ |
+| **Tutorial** | _Coming Soon_ | 
+| **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Fault-Injection-Tool  |
 | **Licence**| Apache 2 |
 | **Contact**| Darren Whigham (dwhigham[at]flexiant.com) |
