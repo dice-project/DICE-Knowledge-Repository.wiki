@@ -159,9 +159,9 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Documentation** | D4.3 - Quality anomaly detection and trace checking tools - Initial version |
 | **Tutorial** | _Coming Soon_ | 
 | **Video**| _Coming Soon_ |
-| **Source code** | _Coming Soon_ |
-| **Licence**| _Coming Soon_  |
-| **Contact**| _Coming Soon_ |
+| **Source code** | https://github.com/dice-project/DICE-Trace-Checking |
+| **Licence**| Apache 2  |
+| **Contact**| <ul> <li>Marcello Maria Bersani (marcellomaria.bersani[at]polimi.it)</li> <li> Matteo Rossi (matteo.rossi[at]polimi.it) </li> <li>Francesco Marconi (francesco.marconi[at]polim.it) </li> </ul> |
 
 <a name="enhancement"/>
 ## Enhancement Tool 
