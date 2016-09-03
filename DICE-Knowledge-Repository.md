@@ -76,7 +76,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Tutorial** | _Link to the QUDOS paper on the Profile when available_ | 
 | **Video**| http://tiny.cc/z1qzay |
 | **Source code** | https://github.com/dice-project/DICE-Profiles  |
-| **Licence**| Open source  |
+| **Licence**| EPL  |
 | **Contact**| José Merseguer (jmerse[at]unizar.es) |
 
 <a name="delivery"/>
@@ -112,7 +112,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Tutorial** | _Link to the JJCC paper on the Simulation Tool when available_ | 
 | **Video**| http://tiny.cc/z1qzay |
 | **Source code** | https://github.com/dice-project/DICE-Simulation  |
-| **Licence**| Open Source  |
+| **Licence**| EPL  |
 | **Contact**| José Merseguer (jmerse[at]unizar.es) |
 
 <a name="optimization"/>
