@@ -110,7 +110,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | The Simulation Tool is a key component of the DICE Framework. The tool is able to simulate the behavior of a DIA to assess its performance and reliability using a Petri net model. The DIA can be defined both at DPIM level or at DTSM level using a particular technology (e.g., Storm, Spark). The DIA needs to be modelled using the DICE profile. | 
 | **Documentation** | D3.2 - DICE simulation tools - Initial version at http://www.dice-h2020.eu/deliverables/ |
 | **Tutorial** | _Link to the JJCC paper on the Simulation Tool when available_ | 
-| **Video**| http://tiny.cc/z1qzay |
+| **Video**|https://www.youtube.com/watch?v=lZX6IoHgHc0|
 | **Source code** | https://github.com/dice-project/DICE-Simulation  |
 | **Licence**| EPL  |
 | **Contact**| José Merseguer (jmerse[at]unizar.es) |
@@ -146,7 +146,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | The anomaly detection tool will reason on the base of black box and machine learning models constructed from the monitoring data. In order to models able to detect not only point anomalies but also contextual anomalies, the tool will select a subset of data features from the Monitoring Platform to train and validate a predictive model, which is later stored in Monitoring Platform itself. The predictive models are then used to detect contextual anomalies in real-time monitoring data streams. A second use case supported by the anomaly detection tool is the analysis of monitoring data based on two different versions of DICE application, thus detecting anomalies introduced by latest code changes. | 
 | **Documentation** | _Coming Soon_ |
 | **Tutorial** | _Coming Soon_ | 
-| **Video**|https://www.youtube.com/embed/RnRxc09vphg|
+| **Video**|https://www.youtube.com/watch?v=RnRxc09vphg|
 | **Source code** | _Coming Soon_ |
 | **Licence**| _Coming Soon_  |
 | **Contact**| Gabriel Iuhasz (iuhasz.gabriel[at]e-uvt.ro)  |
