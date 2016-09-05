@@ -207,7 +207,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | The DICE Fault Injection Tool has been developed to generate faults  within Virtual Machines and at the Cloud Provider Level. The FIT provides the ability for a user to generate faults at the VM level  and an administrator at a cloud level. The purpose of the FIT is to allow cloud platform owners /Application VM owners  a means to test the resiliency of a cloud installation as an application target. With this approach, the designers can use robust testing, showing where to harden the application before it reaches a commercial environment and allows a user/application owner to test and understand their application design/ deployment in the event of a cloud failure or outage. Thus allowing for the mitigation of risk in advance of a cloud based deployment. This tool will assist developers and cloud operators in offering their best services to all customers and simplify testing within the DevOps paradigm.  | 
 | **Documentation** |  https://github.com/dice-project/DICE-Fault-Injection-Tool/blob/master/README.md  |
 | **Tutorial** | https://github.com/dice-project/DICE-Fault-Injection-Tool/wiki/Getting-Started | 
-| **Video**| _Coming Soon_ |
+| **Video**| https://www.youtube.com/watch?v=gqaO42sk-Z4&feature=youtu.be|
 | **Source code** | https://github.com/dice-project/DICE-Fault-Injection-Tool  |
 | **Licence**| Apache 2 |
 | **Contact**| Darren Whigham (dwhigham[at]flexiant.com) |
