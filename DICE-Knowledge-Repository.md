@@ -146,7 +146,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | The anomaly detection tool will reason on the base of black box and machine learning models constructed from the monitoring data. In order to models able to detect not only point anomalies but also contextual anomalies, the tool will select a subset of data features from the Monitoring Platform to train and validate a predictive model, which is later stored in Monitoring Platform itself. The predictive models are then used to detect contextual anomalies in real-time monitoring data streams. A second use case supported by the anomaly detection tool is the analysis of monitoring data based on two different versions of DICE application, thus detecting anomalies introduced by latest code changes. | 
 | **Documentation** | _Coming Soon_ |
 | **Tutorial** | _Coming Soon_ | 
-| **Video**| _Coming Soon_ |
+| **Video**| <iframe width="560" height="315" src="https://www.youtube.com/embed/RnRxc09vphg" frameborder="0" allowfullscreen></iframe>|
 | **Source code** | _Coming Soon_ |
 | **Licence**| _Coming Soon_  |
 | **Contact**| Gabriel Iuhasz (iuhasz.gabriel[at]e-uvt.ro)  |
