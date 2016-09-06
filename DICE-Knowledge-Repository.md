@@ -73,11 +73,11 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The DICE Profile is a UML Profile based on MARTE (Modeling and Analysis of Real-time and Embedded Systems) and DAM (Dependability Modeling and Analysis) profiles. The DICE Profile introduces concepts needed for the modeling of DIA at the different abstraction levels of DICE, i.e., DPIM, DTSM and DDSM.  | 
 | **Documentation** | D2.1 - Design and quality abstractions - Initial version at http://www.dice-h2020.eu/deliverables/ |
-| **Tutorial** | _Link to the QUDOS paper on the Profile when available_ | 
+| **Tutorial** | http://dl.acm.org/citation.cfm?id=2945412 | 
 | **Video**| http://tiny.cc/z1qzay |
 | **Source code** | https://github.com/dice-project/DICE-Profiles  |
 | **Licence**| EPL  |
-| **Contact**| José Merseguer (jmerse[at]unizar.es) |
+| **Contact**| José Merseguer (jmerse[at]unizar.es), José-Ignacio Requeno (nrequeno[at]unizar.es), Diego Pérez (diegop[at]unizar.es) |
 
 <a name="delivery"/>
 ## Delivery Tool 
@@ -113,7 +113,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Video**|https://www.youtube.com/watch?v=lZX6IoHgHc0|
 | **Source code** | https://github.com/dice-project/DICE-Simulation  |
 | **Licence**| EPL  |
-| **Contact**| José Merseguer (jmerse[at]unizar.es) |
+| **Contact**| José Merseguer (jmerse[at]unizar.es), José-Ignacio Requeno (nrequeno[at]unizar.es), Diego Pérez (diegop[at]unizar.es)|
 
 <a name="optimization"/>
 ## Optimization Tool 
