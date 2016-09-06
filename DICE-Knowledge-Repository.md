@@ -77,7 +77,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Video**| http://tiny.cc/z1qzay |
 | **Source code** | https://github.com/dice-project/DICE-Profiles  |
 | **Licence**| EPL  |
-| **Contact**| José Merseguer (jmerse[at]unizar.es), José-Ignacio Requeno (nrequeno[at]unizar.es), Diego Pérez (diegop[at]unizar.es) |
+| **Contact**| <ul><li>José Merseguer (jmerse[at]unizar.es)</li><li>José-Ignacio Requeno (nrequeno[at]unizar.es)</li><li>Diego Pérez (diegop[at]unizar.es)</li></ul> |
 
 <a name="delivery"/>
 ## Delivery Tool 
@@ -113,7 +113,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Video**|https://www.youtube.com/watch?v=lZX6IoHgHc0|
 | **Source code** | https://github.com/dice-project/DICE-Simulation  |
 | **Licence**| EPL  |
-| **Contact**| José Merseguer (jmerse[at]unizar.es), José-Ignacio Requeno (nrequeno[at]unizar.es), Diego Pérez (diegop[at]unizar.es)|
+| **Contact**| <ul><li>José Merseguer (jmerse[at]unizar.es)</li><li>José-Ignacio Requeno (nrequeno[at]unizar.es)</li><li>Diego Pérez (diegop[at]unizar.es)</li></ul>|
 
 <a name="optimization"/>
 ## Optimization Tool 
