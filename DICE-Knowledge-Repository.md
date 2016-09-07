@@ -109,7 +109,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The Simulation Tool is a key component of the DICE Framework. The tool is able to simulate the behavior of a DIA to assess its performance and reliability using a Petri net model. The DIA can be defined both at DPIM level or at DTSM level using a particular technology (e.g., Storm, Spark). The DIA needs to be modelled using the DICE profile. | 
 | **Documentation** | D3.2 - DICE simulation tools - Initial version at http://www.dice-h2020.eu/deliverables/ |
-| **Tutorial** | _Link to the JJCC paper on the Simulation Tool when available_ | 
+| **Tutorial** | https://github.com/dice-project/DICE-Simulation/wiki/Getting-Started | 
 | **Video**| https://www.youtube.com/watch?v=lZX6IoHgHc0 |
 | **Source code** | https://github.com/dice-project/DICE-Simulation  |
 | **Licence**| EPL  |
