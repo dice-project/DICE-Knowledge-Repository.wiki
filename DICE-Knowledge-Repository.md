@@ -84,10 +84,10 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 ## Delivery Tool 
 | Items | Contents | 
 | --- | --- | --- |
-| **Short Description** | DICE delivery tools enable a simple way to continuously deploy data intensive applications in a testbed. Starting up Big Data clusters for running applications such as Storm is a matter of executing a TOSCA YAML document. The tools consist of a deployment service, which is complete with a web user interface and command line interface, and a DICE technology library. They can be used for experimenting with various setups of Big Data technology without the need to spend effort on manually installing and configuring the cluster. We have also designed the tools to work well in a Continuous Integration workflow, where they assist with the quality assurance of the data intensive applications being developed. | 
+| **Short Description** | DICE delivery tools enable a simple way to continuously deploy data intensive applications in a testbed. Starting up Big Data clusters for running applications such as Storm is a matter of executing a TOSCA YAML document. The tools consist of a deployment service, which is complete with a web user interface and command line interface, and a DICE technology library. They can be used for experimenting with various setups of Big Data technology without the need to spend effort on manually installing and configuring the cluster. We have also designed the tools to work well in a Continuous Integration workflow, where they assist with the quality assurance of the data intensive applications being developed. |
 | **Documentation** | https://github.com/dice-project/DICE-Deployment-Service/blob/master/README.md  |
-| **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Deployment-Service/blob/master/doc/UserGuide.md | 
-| **DICE IDE Execution Tutorial** | - | 
+| **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Deployment-Service/blob/master/doc/UserGuide.md |
+| **DICE IDE Execution Tutorial** | https://github.com/dice-project/DICE-Deployment-IDE-Plugin/wiki/Getting-Started |
 | **Video**| https://www.youtube.com/watch?v=2s3mEKq7QIE |
 | **Source code** | https://github.com/dice-project/DICE-Deployment-Service  |
 | **Licence**| BSD 3-clause |
