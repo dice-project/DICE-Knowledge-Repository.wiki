@@ -172,7 +172,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The Enhancement Tools are the main tool to close the loop between runtime (monitoring data) and design time (models and tools). They feature the correlation between monitoring data to find the existence of different abstractions between design concepts and runtime measurements. They also provide the initial parameters for the Simulation tools and optimization tools from monitoring data and detect the anti-patterns in the application design. | 
 | **Documentation** | https://github.com/dice-project/DICE-Enhancement-FG/wiki   |
-| **Tutorial** | https://github.com/dice-project/DICE-Enhancement-FG/wiki/Getting-Started | 
+| **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Enhancement-FG/wiki/Getting-Started | 
+| **DICE IDE Execution Tutorial** | https://github.com/dice-project/DICE-Enhancement-FG/wiki/Getting-Started | 
 | **Video**| https://www.youtube.com/watch?v=Ii3V4zaIwe4 |
 | **Source code** | https://github.com/dice-project/DICE-Enhancement-FG   |
 | **Licence**| BSD 3-clause  |
