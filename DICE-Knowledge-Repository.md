@@ -186,7 +186,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | This is a suite of tools to help stress testing data-intensive applications based on technologies such as Hadoop/MapReduce, Storm and Cassandra. The idea is to put the developer in condition to run basic load tests on the application throughout the development cycle, in order to support the activities of configuration optimization and anomaly detection across software versions. An initial release of this tool is set for February 2017. | 
 | **Documentation** | _Due Jan 2017_ |
-| **Tutorial** | _Due Jan 2017_ | 
+| **Stand-Alone Tutorial** | _Due Jan 2017_ | 
+| **DICE IDE Execution Tutorial** | _Due Jan 2017_ | 
 | **Video**| _Due Jan 2017_ |
 | **Source code** | _Due Jan 2017_ |
 | **Licence**| _Due Jan 2017_  |
@@ -198,7 +199,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The Configuration optimization tool automatically tune the configuration parameters of data intensive applications (DIA). DIAs (e.g., Oryx2) are developed with several technologies (e.g., Apache Storm, Hadoop, Spark, Cassandra) each of which has typically dozens of configurable parameters that should be carefully tuned in order to perform optimally. CO tool enables end users of such application to auto-tune their application in order to get the best performance. CO is already integrated with DICE delivery tools (including deployment service and continuous integration) as well as DICE monitoring platform. | 
 | **Documentation** | https://github.com/dice-project/DICE-Configuration-BO4CO |
-| **Tutorial** | <ul><li>http://www.slideshare.net/pooyanjamshidi/transfer-learning-for-optimal-configuration-of-big-data-software</li><li>http://www.slideshare.net/pooyanjamshidi/configuration-optimization-tool</li><li>http://www.slideshare.net/pooyanjamshidi/configuration-optimization-for-big-data-software</li></ul>| 
+| **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Configuration-BO4CO/wiki | 
+| **DICE IDE Execution Tutorial** | Coming Soon | 
 | **Video**| Coming Soon |
 | **Source code** | https://github.com/dice-project/DICE-Configuration-BO4CO  |
 | **Licence**| Dual Licence - commercial and BSD 3-clause  |
