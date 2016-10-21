@@ -73,8 +73,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The DICE Profile is a UML Profile based on MARTE (Modeling and Analysis of Real-time and Embedded Systems) and DAM (Dependability Modeling and Analysis) profiles. The DICE Profile introduces concepts needed for the modeling of DIA at the different abstraction levels of DICE, i.e., DPIM, DTSM and DDSM.  | 
 | **Documentation** | D2.1 - Design and quality abstractions - Initial version at http://www.dice-h2020.eu/deliverables/ |
-| **Stand-Alone Tutorial** | http://dl.acm.org/citation.cfm?id=2945412 | 
-| **DICE IDE Execution Tutorial** | - |
+| **DICE IDE Execution Tutorial** | http://dl.acm.org/citation.cfm?id=2945412  |
+| **Stand-Alone Tutorial** | Same as DICE IDE Execution Tutorial | 
 | **Video**| http://tiny.cc/z1qzay |
 | **Source code** | https://github.com/dice-project/DICE-Profiles  |
 | **Licence**| EPL  |
@@ -111,8 +111,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The Simulation Tool is a key component of the DICE Framework. The tool is able to simulate the behavior of a DIA to assess its performance and reliability using a Petri net model. The DIA can be defined both at DPIM level or at DTSM level using a particular technology (e.g., Storm, Spark). The DIA needs to be modelled using the DICE profile. | 
 | **Documentation** | D3.2 - DICE simulation tools - Initial version at http://www.dice-h2020.eu/deliverables/ |
-| **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Simulation/wiki/Getting-Started | 
-| **DICE IDE Execution Tutorial** | - |
+| **DICE IDE Execution Tutorial** | https://github.com/dice-project/DICE-Simulation/wiki/Getting-Started |
+| **Stand-Alone Tutorial** | Same as DICE IDE Execution Tutorial | 
 | **Video**| https://www.youtube.com/watch?v=lZX6IoHgHc0 |
 | **Source code** | https://github.com/dice-project/DICE-Simulation  |
 | **Licence**| EPL  |
