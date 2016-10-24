@@ -124,8 +124,8 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- | --- |
 | **Short Description** | The optimization tool allows the DICE architect to assess the performance and minimize the deployment cost of data-intensive applications against user-defined properties, in particular meeting of deadlines under different levels of cluster congestion. The input is a DICE DDSM model, enriched with the SLAs to be achieved and a description of the execution environment (e.g., list of candidate providers, list of virtual machine types, etc.). The optimization consists in finding the less expensive cluster configuration able to guarantee the application jobs to be executed before a user defined deadline. The architect can analyze the application behavior under different conditions.  For example, she can study pros and cons of public clouds versus private cloud in terms of execution costs.  | 
 | **Documentation** | D3.8.  DICE Optimization Tools — Initial Version |
-| **Tutorial** | https://github.com/dice-project/DICE-Optimisation-Front-End/wiki/Getting-Started | 
-| **Video**| _Coming Soon_ |
+| **Tutorial** | https://github.com/dice-project/DICE-Optimisation-Front-End/wiki | 
+| **Video**| https://www.youtube.com/watch?v=NV_oslT4xXk |
 | **Source code** | <ul><li>https://github.com/dice-project/DICE-Optimisation-Back-End</li><li>https://github.com/dice-project/DICE-Optimisation-Front-End</li></ul> |
 | **Licence**| Apache 2  |
 | **Contact**| <ul><li>Danilo Ardagna (danilo.ardagna[at]polimi.it)</li><li>Eugenio Gianniti (eugenio.gianniti[at]polimi.it)</li></ul> |
