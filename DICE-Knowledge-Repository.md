@@ -91,7 +91,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Stand-Alone Tutorial** | --- | 
 | **Video**| --- |
 | **Source code** | ---  |
-| **Licence**| ---  |
+| **Licence**| Dual licensng: BSD-3 + commercial |
 | **Contact**| <ul><li>Damian A. Tamburri (damianandrew.tamburri@polimi.it)</li><li>Michele Guerriero (michele.guerriero@polimi.it)</li><li>Matej Artac (matej.artac@xlab.si)</li></ul> |
 
 <a name="delivery"/>
