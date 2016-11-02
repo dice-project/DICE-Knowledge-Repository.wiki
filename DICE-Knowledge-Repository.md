@@ -89,7 +89,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Documentation** | http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D2.3_Deployment-abstractions-Initial-version.pdf |
 | **Stand-Alone Tutorial** | https://github.com/DICERs/DICER/wiki | 
 | **Video**| --- |
-| **Source code** | https://github.com/DICERs/DICER |
+| **Source code** | --- |
 | **Licence**| Dual licensng: BSD-3 + commercial |
 | **Contact**| <ul><li>Damian A. Tamburri (damianandrew.tamburri@polimi.it)</li><li>Michele Guerriero (michele.guerriero@polimi.it)</li><li>Matej Artac (matej.artac@xlab.si)</li></ul> |
 
