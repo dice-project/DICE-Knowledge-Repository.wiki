@@ -3,6 +3,7 @@
 [DICE IDE](#ide)  
 [DICE Tools](#tools)  
 * [UML Profile](#profile)
+* [Deployment Modelling Tool](#deploy)
 * [Delivery Tool](#delivery)
 * [Verification Tool](#verification)
 * [Simulation Tool](#simulation)
@@ -79,6 +80,19 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Source code** | https://github.com/dice-project/DICE-Profiles  |
 | **Licence**| EPL  |
 | **Contact**| <ul><li>José Merseguer (jmerse[at]unizar.es)</li><li>José-Ignacio Requeno (nrequeno[at]unizar.es)</li><li>Diego Pérez (diegop[at]unizar.es)</li></ul> |
+
+<a name="Deployment Modelling"/>
+## Deployment Modelling (DICER) 
+| Items | Contents | 
+| --- | --- | --- |
+| **Short Description** | DICER is a tool with the goal of supporting the TOSCA-based deployment modelling and infrastructure management of Big Data applications. Main goal of DICER is to exploit deployment models specified in concordance with the DICE Deployment Specific metamodel (DDSM), and use a visual specification of this metamodel to quickly produce a fully deployable TOSCA blueprint in a manner of minutes in order to speed up the deployment process.  | 
+| **Documentation** | --- |
+| **DICE IDE Execution Tutorial** | ---  |
+| **Stand-Alone Tutorial** | --- | 
+| **Video**| --- |
+| **Source code** | ---  |
+| **Licence**| ---  |
+| **Contact**| <ul><li>Damian A. Tamburri (damianandrew.tamburri@polimi.it)</li><li>Michele Guerriero (michele.guerriero@polimi.it)</li><li>Matej Artac (matej.artac@xlab.si)</li></ul> |
 
 <a name="delivery"/>
 ## Delivery Tool 
