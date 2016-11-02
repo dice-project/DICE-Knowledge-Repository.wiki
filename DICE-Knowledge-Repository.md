@@ -82,10 +82,10 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Contact**| <ul><li>José Merseguer (jmerse[at]unizar.es)</li><li>José-Ignacio Requeno (nrequeno[at]unizar.es)</li><li>Diego Pérez (diegop[at]unizar.es)</li></ul> |
 
 <a name="deploy"/>
-## Deployment Modelling (DICER) 
+## Deployment Modelling Tool
 | Items | Contents | 
 | --- | --- | --- |
-| **Short Description** | DICER is a tool with the goal of supporting the TOSCA-based deployment modelling and infrastructure management of Big Data applications. Main goal of DICER is to exploit deployment models specified in concordance with the DICE Deployment Specific metamodel (DDSM), and use a visual specification of this metamodel to quickly produce a fully deployable TOSCA blueprint in a manner of minutes in order to speed up the deployment process.  | 
+| **Short Description** | Besides using UML as our default modelling infrastructure, we provide our own deployment modelling tool, i.e., DICER, with the goal of supporting the TOSCA-based deployment modelling and infrastructure management of Big Data applications. DICER exploits deployment models specified in concordance with the DICE Deployment Specific metamodel (DDSM), and provides a simple visual specification GUI of this metamodel to quickly produce a fully deployable TOSCA blueprint in a manner of minutes in order to speed up the deployment process.  | 
 | **Documentation** | http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D2.3_Deployment-abstractions-Initial-version.pdf |
 | **DICE IDE Execution Tutorial** | https://github.com/DICERs/DICER/blob/master/README.md |
 | **Stand-Alone Tutorial** | https://github.com/DICERs/DICER/releases | 
