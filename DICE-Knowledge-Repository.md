@@ -101,7 +101,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Documentation** | https://github.com/dice-project/DICE-Deployment-Service/blob/master/README.md  |
 | **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Deployment-Service/blob/master/doc/UserGuide.md |
 | **DICE IDE Execution Tutorial** | https://github.com/dice-project/DICE-Deployment-IDE-Plugin/wiki/Getting-Started |
-| **Video**| https://www.youtube.com/watch?v=2s3mEKq7QIE |
+| **Video**| https://www.youtube.com/watch?v=xtZnTwN1l4o |
 | **Source code** | https://github.com/dice-project/DICE-Deployment-Service  |
 | **Licence**| BSD 3-clause |
 | **Contact**| Matej Artac (matej.artac[at]xlab.si) |
