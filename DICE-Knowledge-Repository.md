@@ -215,7 +215,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Documentation** | https://github.com/dice-project/DICE-Configuration-BO4CO |
 | **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Configuration-BO4CO/wiki | 
 | **DICE IDE Execution Tutorial** | Coming Soon | 
-| **Video**| Coming Soon |
+| **Video**| https://www.youtube.com/watch?v=QGC5MGMEfYo |
 | **Source code** | https://github.com/dice-project/DICE-Configuration-BO4CO  |
 | **Licence**| Dual Licence - commercial and BSD 3-clause  |
 | **Contact**| <ul><li>Pooyan Jamshidi (p.jamshidi[at]imperial.ac.uk)</li><li>Giuliano Casale (g.casale[at]imperial.ac.uk)</li></ul> |
