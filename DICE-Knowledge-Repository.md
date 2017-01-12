@@ -230,4 +230,4 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Video**| https://www.youtube.com/watch?v=gqaO42sk-Z4 |
 | **Source code** | https://github.com/dice-project/DICE-Fault-Injection-Tool  |
 | **Licence**| Apache 2 |
-| **Contact**| Darren Whigham (dwhigham[at]flexiant.com) |
+| **Contact**| Darren Whigham (dwhigham[at]flexiops.com) |
