@@ -199,12 +199,12 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | Items | Contents | 
 | --- | --- | --- |
 | **Short Description** | This is a suite of tools to help stress testing data-intensive applications based on technologies such as Hadoop/MapReduce, Storm and Cassandra. The idea is to put the developer in condition to run basic load tests on the application throughout the development cycle, in order to support the activities of configuration optimization and anomaly detection across software versions. An initial release of this tool is set for February 2017. | 
-| **Documentation** | _Due Jan 2017_ |
-| **Stand-Alone Tutorial** | _Due Jan 2017_ | 
-| **DICE IDE Execution Tutorial** | _Due Jan 2017_ | 
-| **Video**| _Due Jan 2017_ |
-| **Source code** | _Due Jan 2017_ |
-| **Licence**| _Due Jan 2017_  |
+| **Documentation** | https://github.com/dice-project/DICE-Quality-Testing/wiki/ |
+| **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Quality-TestingG/wiki/Getting-Started | 
+| **DICE IDE Execution Tutorial** | N/A yet | 
+| **Video**| N/A yet |
+| **Source code** |https://github.com/dice-project/DICE-Quality-Testing |
+| **Licence**| BSD 3-clause  |
 | **Contact**| Tatiana Ustinova (t.ustinova[at]imperial.ac.uk) |
 
 <a name="configuration"/>
