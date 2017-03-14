@@ -1,7 +1,6 @@
 # Table of Contents  
 [Introduction](#introduction)  
 [DICE IDE](#ide)  
-[DICE Models](#models)  
 [DICE Tools](#tools)  
 * [UML Profile](#profile)
 * [Deployment Modelling Tool](#deploy)
@@ -66,19 +65,6 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Source code** | https://github.com/dice-project/DICE-Platform |
 | **Licence**|  Open source |
 | **Contact**|Marc Gil (mgil[at]prodevelop.es) |
-
-<a name="models"/>
-# DICE Models
-
-| Items | Contents | 
-| --- | --- | --- |
-| **Short Description** | DICE Models offer a basis to explore the core representational means and knowledge manipulation and analysis we are adopting in DICE. DICE models are based on the DICE profile and edited/maintained by means of the DICE IDE. Finally, models are analyzed by means of DICE tools. | 
-| **Documentation** | <ul><li>D2.1 DICE Design and Quality Abstractions - Initial version</li><li>D2.1 DICE Design and quality abstractions - Initial version http://www.dice-h2020.e/deliverables/</li></ul>|
-| **Tutorial** | https://github.com/dice-project/Wikistats-Models    | 
-| **Video**| http://tiny.cc/z1qzay |
-| **Source code** | https://github.com/dice-project/Wikistats-Models |
-| **Licence**|  Open-source |
-| **Contact**|Damian A. Tamburri (damianandrew.tamburri[at]polimi.it) |
 
 <a name="tools"/>
 # DICE Tools 
