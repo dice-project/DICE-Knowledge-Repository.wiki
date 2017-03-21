@@ -21,7 +21,7 @@
 
 # Introduction
 
-DICE is a DevOps platform for Big Data application development created by the[DICE consortium](http://www.dice-h2020.eu) through a collaborative effort sponsored by Horizon2020.
+DICE is a DevOps platform for Big Data application development created by the [DICE consortium](http://www.dice-h2020.eu) through a collaborative effort sponsored by Horizon2020.
 A high-level overview of the DICE framework is shown in the figure below. This framework includes the following components:
 
 * **DICE IDE**: an integrated development environment to accelerate coding, design and application prototyping based on the DICE Profile for UML and the DICE Methodology;
@@ -30,7 +30,7 @@ A high-level overview of the DICE framework is shown in the figure below. This f
 
 * **Feedback and  Iterative Enhancement tools**: a monitoring platform tailored to Big Data technologies and coupled with tools that will continuously detect quality anomalies that affect the application design and explain how the data-intensive application utilizes resources;
 
-* **Continuous Delivery and Testing  tools**: a set of tools and methods supporting delivery on private and  public  clouds via a TOSCA-compliant3deployment tool, optimal application configuration, continuous integration, and quality testing.
+* **Continuous Delivery and Testing  tools**: a set of tools and methods supporting delivery on private and  public  clouds via a TOSCA-compliant deployment tool, optimal application configuration, continuous integration, and quality testing.
 
 ![DICE Framework](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/07/DICE-Framework.png)
 
