@@ -75,13 +75,13 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 
 | Items | Contents | 
 | --- | --- |
-| **Short Description** | DICE Models offer a basis to explore the core representational means and knowledge manipulation and analysis we are adopting in DICE. DICE models are based on the DICE profile and edited/maintained by means of the DICE IDE. Finally, models are analyzed by means of DICE tools. | 
-| **Documentation** | <ul><li>D2.1 DICE Design and Quality Abstractions - Initial version</li><li>D2.1 DICE Design and quality abstractions - Initial version http://www.dice-h2020.e/deliverables/</li></ul>|
-| **Tutorial** | https://github.com/dice-project/Wikistats-Models    | 
-| **Video**| http://tiny.cc/z1qzay |
-| **Source code** | https://github.com/dice-project/Wikistats-Models |
+| **Short Description** | The DICE Models project is a basic offer of models to explore the core representational means and knowledge manipulation and analysis we are adopting in DICE. DICE models are based on the DICE profile and edited/maintained by means of the DICE IDE. Finally, models are analyzed by means of DICE tools. | 
+| **Documentation** | <ul><li>D2.1 DICE Design and quality abstractions - Initial version http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/02/D2.1_Design-and-quality-abstractions-Initial-version.pdf</li></ul>|
+| **Tutorial** | https://github.com/dice-project/DICE-WikiStats  | 
+| **Video**| see DICE Profile |
+| **Source code** | https://github.com/dice-project/DICE-WikiStats |
 | **Licence**|  Open-source |
-| **Contact**|Damian A. Tamburri (damianandrew.tamburri[at]polimi.it) |
+| **Contact**| Damian A. Tamburri (damianandrew.tamburri[at]polimi.it) |
 
 
 <a name="tools"/>
@@ -113,7 +113,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | Besides using UML as our default modelling infrastructure, we provide our own deployment modelling tool, i.e., DICER, with the goal of supporting the TOSCA-based deployment modelling and infrastructure management of Big Data applications. DICER exploits deployment models specified in concordance with the DICE Deployment Specific metamodel (DDSM), and provides a simple visual specification GUI of this metamodel to quickly produce a fully deployable TOSCA blueprint in a manner of minutes in order to speed up the deployment process.  | 
 | **Documentation** | http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D2.3_Deployment-abstractions-Initial-version.pdf |
 | **Stand-Alone Tutorial** | https://github.com/dice-project/DICER/wiki | 
-| **Video**| --- |
+| **Video**| http://tinyurl.com/ls999cn |
 | **Source code** | https://github.com/dice-project/DICER |
 | **Licence**| Dual licensng: BSD-3 + commercial |
 | **Contact**| <ul><li>Damian A. Tamburri (damianandrew.tamburri@polimi.it)</li><li>Michele Guerriero (michele.guerriero@polimi.it)</li><li>Matej Artac (matej.artac@xlab.si)</li></ul> |
