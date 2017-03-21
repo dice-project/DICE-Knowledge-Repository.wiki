@@ -97,7 +97,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | Items | Contents | 
 | --- | --- |
 | **Short Description** | The DICE Profile is a UML Profile based on MARTE (Modeling and Analysis of Real-time and Embedded Systems) and DAM (Dependability Modeling and Analysis) profiles. The DICE Profile introduces concepts needed for the modeling of DIA at the different abstraction levels of DICE, i.e., DPIM, DTSM and DDSM.  | 
-| **Documentation** | D2.1 - Design and quality abstractions - Initial version at http://www.dice-h2020.eu/deliverables/ |
+| **Documentation** | D2.2 - Design and quality abstractions - Final version at http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/02/D2.2_Design-and-quality-abstractions-Final-version.pdf |
 | **DICE IDE Execution Tutorial** | http://dl.acm.org/citation.cfm?id=2945412  |
 | **Stand-Alone Tutorial** | Same as DICE IDE Execution Tutorial | 
 | **Video**| http://tiny.cc/z1qzay |
