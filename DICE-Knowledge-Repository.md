@@ -215,7 +215,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | --- | --- |
 | **Short Description** | Trace checking is an approach for the analysis of system executions, that are recorded as sequences of timestamped events, to establish whether a certain property (usually expressed in temporal logic) is satisfied. Trace checking tool is employed to extract information that is Coming Soon from standard monitoring platforms whereas this information is specific of the modeling used for verification in DICE. The collected data is used to assess the validity of the results obtained at design time with the verification tool. | 
 | **Documentation** | [D4.3 - Quality anomaly detection and trace checking tools - Initial version](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D4.3-Quality-anomaly-detection-and-trace-checking-tools-Initial-version.pdf) |
-| **Tutorial** | https://github.com/dice-project/DICE-Trace-Checking/wiki/Getting-Started | 
+| **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Trace-Checking/wiki/Getting-Started | 
 | **Video**| _Coming Soon_ |
 | **Source code** | https://github.com/dice-project/DICE-Trace-Checking |
 | **Licence**| Apache 2  |
