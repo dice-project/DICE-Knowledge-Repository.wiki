@@ -63,7 +63,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | Items | Contents | 
 | --- | --- |
 | **Short Description** | The DICE IDE is an integrated environment for MDE where a designer can create models to describe data-intensive applications and their underpinning technology stack. The IDE integrates the execution of the different DICE tools, in order to minimize learning curves and simplify adoption. It is based on Eclipse Neon 4.6 which is a de-facto standard for the creation of software engineering models based on the MDE approach. | 
-| **Documentation** | <ul><li>D1.5 DICE framework - Initial version</li><li>D1.6 DICE framework - Final version http://www.dice-h2020.e/deliverables/</li></ul>|
+| **Documentation** | <ul><li>D1.5 DICE framework - Initial version http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/02/D1.5_DICE-Framework-%E2%80%93-Initial-version.pdf </li><li>D1.6 DICE framework - Final version http://www.dice-h2020.e/deliverables/</li></ul>|
 | **Tutorial** | https://github.com/dice-project/DICE-Platform/blob/master/README.md    | 
 | **Video**| http://tinyurl.com/jexk9cd |
 | **Source code** | https://github.com/dice-project/DICE-Platform |
