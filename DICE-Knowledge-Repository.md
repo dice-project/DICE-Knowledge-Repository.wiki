@@ -248,7 +248,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Documentation** | https://github.com/dice-project/DICE-Quality-Testing/wiki/ |
 | **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Quality-TestingG/wiki/Getting-Started | 
 | **DICE IDE Execution Tutorial** | _Coming soon_ | 
-| **Video**| _Coming soon_ |
+| **Video**| https://www.dropbox.com/s/mqy7d89spt8ea59/demo1.avi?dl=0 |
 | **Source code** |https://github.com/dice-project/DICE-Quality-Testing |
 | **Licence**| BSD 3-clause  |
 | **Contact**| Tatiana Ustinova (t.ustinova[at]imperial.ac.uk) |
