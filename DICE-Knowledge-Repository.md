@@ -79,7 +79,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | The DICE Models project is a basic offer of models to explore the core representational means and knowledge manipulation and analysis we are adopting in DICE. DICE models are based on the DICE profile and edited/maintained by means of the DICE IDE. Finally, models are analyzed by means of DICE tools. | 
 | **Documentation** | <ul><li>D2.1 DICE Design and quality abstractions - Initial version http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/02/D2.1_Design-and-quality-abstractions-Initial-version.pdf</li></ul>|
 | **Tutorial** | https://github.com/dice-project/DICE-WikiStats  | 
-| **Video**| see DICE Profile |
+| **Video**| http://tinyurl.com/ls999cn |
 | **Source code** | https://github.com/dice-project/DICE-WikiStats |
 | **Licence**|  Open-source |
 | **Contact**| Damian A. Tamburri (damianandrew.tamburri[at]polimi.it) |
@@ -247,10 +247,11 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | This is a suite of tools to help stress testing data-intensive applications based on technologies such as Hadoop/MapReduce, Storm and Cassandra. The idea is to put the developer in condition to run basic load tests on the application throughout the development cycle, in order to support the activities of configuration optimization and anomaly detection across software versions. An initial release of this tool is set for February 2017. | 
 | **Documentation** | https://github.com/dice-project/DICE-Quality-Testing/wiki/ |
 | **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Quality-TestingG/wiki/Getting-Started | 
+| **DICE IDE Execution Tutorial** | _Coming soon_ | 
 | **Video**| https://www.youtube.com/watch?v=SfYfAgfDde8&feature=youtu.be |
 | **Source code** |https://github.com/dice-project/DICE-Quality-Testing |
 | **Licence**| BSD 3-clause  |
-| **Contact**| Giuliano Casale (g.casale[at]imperial.ac.uk) |
+| **Contact**| Tatiana Ustinova (t.ustinova[at]imperial.ac.uk) |
 
 <a name="configuration"/>
 
@@ -261,7 +262,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Short Description** | The Configuration optimization tool automatically tune the configuration parameters of data intensive applications (DIA). DIAs (e.g., Oryx2) are developed with several technologies (e.g., Apache Storm, Hadoop, Spark, Cassandra) each of which has typically dozens of configurable parameters that should be carefully tuned in order to perform optimally. CO tool enables end users of such application to auto-tune their application in order to get the best performance. CO is already integrated with DICE delivery tools (including deployment service and continuous integration) as well as DICE monitoring platform. | 
 | **Documentation** | https://github.com/dice-project/DICE-Configuration-BO4CO |
 | **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Configuration-BO4CO/wiki | 
-| **DICE IDE Execution Tutorial** | https://github.com/dice-project/DICE-Configuration-IDE-Plugin/wiki | 
+| **DICE IDE Execution Tutorial** | Coming Soon | 
 | **Video**| https://www.youtube.com/watch?v=QGC5MGMEfYo |
 | **Source code** | https://github.com/dice-project/DICE-Configuration-BO4CO  |
 | **Licence**| Dual Licence - commercial and BSD 3-clause  |
