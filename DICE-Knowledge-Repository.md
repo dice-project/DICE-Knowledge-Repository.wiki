@@ -111,7 +111,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | Items | Contents | 
 | --- | --- |
 | **Short Description** | Besides using UML as our default modelling infrastructure, we provide our own deployment modelling tool, i.e., DICER, with the goal of supporting the TOSCA-based deployment modelling and infrastructure management of Big Data applications. DICER exploits deployment models specified in concordance with the DICE Deployment Specific metamodel (DDSM), and provides a simple visual specification GUI of this metamodel to quickly produce a fully deployable TOSCA blueprint in a manner of minutes in order to speed up the deployment process.  | 
-| **Documentation** | http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D2.3_Deployment-abstractions-Initial-version.pdf |
+| **Documentation** | http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/07/D2.4_Deployment-abstractions-Final-version.pdf |
 | **Stand-Alone Tutorial** | https://github.com/dice-project/DICER/wiki | 
 | **Video**| http://tinyurl.com/ls999cn |
 | **Source code** | https://github.com/dice-project/DICER |
