@@ -30,7 +30,7 @@ A high-level overview of the DICE framework is shown in the figure below. This f
 
 * **Feedback and  Iterative Enhancement tools**: a monitoring platform tailored to Big Data technologies and coupled with tools that will continuously detect [quality anomalies](#anomaly) that affect the application design and explain how the data-intensive application utilizes resources to [enhance](#enhancement) the design;
 
-* **Continuous Delivery and Testing tools**: a set of tools and methods supporting delivery on private and  public  clouds via a TOSCA-compliant [deployment tool](#deploy), optimal [application configuration](#configuration), [continuous integration](#delivery), and [quality testing](#quality).
+* **Continuous Delivery and Testing tools**: a set of tools and methods supporting delivery on private and  public  clouds via a TOSCA-compliant [deployment tool](#deploy), optimal [application configuration](#configuration), [continuous integration](#delivery), [quality testing](#quality), and [fault injection](#fault).
 
 ![DICE Framework](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/07/DICE-Framework.png)
 
