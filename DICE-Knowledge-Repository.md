@@ -24,24 +24,24 @@
 DICE is a DevOps platform for Big Data application development created by the [DICE consortium](http://www.dice-h2020.eu) through a collaborative effort sponsored by Horizon2020.
 A high-level overview of the DICE framework is shown in the figure below. This framework includes the following components:
 
-* **DICE IDE**: an integrated development environment to accelerate coding, design and application prototyping based on the DICE Profile for UML and the DICE Methodology;
+* **DICE IDE**: an integrated development environment to accelerate coding, design and application prototyping based on the [DICE Profile for UML](#profile) and the DICE Methodology;
 
-* **Quality analysis tools**: a set of tools for quality analysis during the early-stage of application design via simulation, verification and optimization methods;
+* **Quality analysis tools**: a set of tools for quality analysis during the early-stage of application design via [simulation](#simulation), [verification](#verification) and [optimization](#optimization) methods;
 
-* **Feedback and  Iterative Enhancement tools**: a monitoring platform tailored to Big Data technologies and coupled with tools that will continuously detect quality anomalies that affect the application design and explain how the data-intensive application utilizes resources;
+* **Feedback and  Iterative Enhancement tools**: a monitoring platform tailored to Big Data technologies and coupled with tools that will continuously detect [quality anomalies](#anomaly) that affect the application design and explain how the data-intensive application utilizes resources to [enhance](#enhancement) the design;
 
-* **Continuous Delivery and Testing  tools**: a set of tools and methods supporting delivery on private and  public  clouds via a TOSCA-compliant deployment tool, optimal application configuration, continuous integration, and quality testing.
+* **Continuous Delivery and Testing tools**: a set of tools and methods supporting delivery on private and  public  clouds via a TOSCA-compliant [deployment tool](#deploy), optimal [application configuration](#configuration), [continuous integration](#delivery), and [quality testing](#quality).
 
 ![DICE Framework](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/07/DICE-Framework.png)
 
-The above architectural components are further break down in several tools, each one belonging to one of two categories:
+The above architectural components are further broken down in several tools, each one belonging to one of two categories:
 
-* **Development tools**, which  are  primarily  centered  on  the  development  stage  of  the  data-intensive  application.  The  IDE  implements  the  DICE  quality-driven methodology that guides the developer through the different stage of refinement of design models up to implementing the initial prototypes of its application. The IDE supports multiple quality analyses offered by the verification, simulation and optimization tools.
+* **Development tools**, which are primarily centered  on  the development stage  of the data-intensive application.  The  IDE  implements the  DICE  quality-driven methodology that guides the developer through the different stage of refinement of design models up to implementing the initial prototypes of its application. The IDE supports multiple quality analyses offered by the verification, simulation and optimization tools.
 
-* **Runtime  tools**, which collect  data  during  the  application  quality  testing  to  characterize  the efficiency, reliability and correctness of the components. This data is consolidated in the DICE monitoring platform and used to semi-automatically detect anomalies, optimize the system configuration, and enhance the design.The purpose of the tools within each group of tools is explained in details in the following subsections.
+* **Runtime tools**, which collect data during the  application quality testing  to characterize the efficiency, reliability, and correctness of the components. This data is consolidated in the DICE monitoring platform and used to semi-automatically detect anomalies, optimize the system configuration, and enhance the design.The purpose of the tools within each group of tools is explained in details in the following subsections.
 
 ## Development tools
-The  central  element  of  the  DICE  architecture  is  the **Integrated  Development  Environment (IDE)**,where  the  developer  specifies  the  data-intensive  application  using  a  model-driven  engineering approach.  To  support  this  activity,  the  DICE  Eclipse-based  IDE  embeds  the **DICE  UML  profile** which provides   the   stereotypes   and   tagged   values   needed   for   the   specification   of   data-intensive applications in UML.
+The  central element of  the  DICE  architecture  is  the **Integrated  Development  Environment (IDE)**,where  the  developer  specifies  the  data-intensive  application  using  a  model-driven  engineering approach.  To  support  this  activity,  the  DICE  Eclipse-based  IDE  embeds  the **DICE  UML  profile** which provides   the   stereotypes   and   tagged   values   needed   for   the   specification   of   data-intensive applications in UML.
 
 Following  an  Model-Driven Architecture (MDA)  approach,  models  are  defined  by  the  user  in  a  top-down fashion, stemming from platform-independent specifications of components and architecture (**DICE Platform Independent Models**), through assignment of specific technologies to implement such specifications  (**DICE  Technology  Specific  Models**),  and  finally  to  the  mapping  of  the  application components  into  a  concrete  TOSCA-compliant  deployment  specification  (**DICE Deployment Specific Models**) which can be realised as elaborate UML Diagrams or simple and deployment-specific DDSM images within the DICER stand-alone deployment modelling tool.  Such models  can  be  related  by  DICE  model-to-model  transformations  that  are  automatically  executed  within  the  IDE,  to  reduce  the  amount  of  manual  work  required  from  the user. 
 
