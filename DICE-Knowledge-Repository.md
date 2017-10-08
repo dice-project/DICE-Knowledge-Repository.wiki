@@ -259,7 +259,7 @@ The **quality testing** tools will  support  the  generation  of  test  workload
 | **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Configuration-BO4CO/wiki | 
 | **Video**| https://www.youtube.com/watch?v=QGC5MGMEfYo |
 | **Source code** | https://github.com/dice-project/DICE-Configuration-BO4CO  |
-| **Licence**| Dual Licence - commercial and BSD 3-clause  |
+| **Licence**| Dual Licence - BSD 3-clause  |
 | **Contact**| Giuliano Casale (g.casale[at]imperial.ac.uk) |
 
 <a name="fault"/>
