@@ -41,6 +41,14 @@ The above architectural components are further broken down in several tools, eac
 * **Runtime tools**, which collect data during the  application quality testing  to characterize the efficiency, reliability, and correctness of the components. This data is consolidated in the DICE monitoring platform and used to semi-automatically detect anomalies, optimize the system configuration, and enhance the design.The purpose of the tools within each group of tools is explained in details in the following subsections.
 
 ## Development tools
+The development tools are as follows:
+* [UML Profile](#profile)
+* [Deployment Modelling Tool](#deploy)
+* [Delivery Tool](#delivery)
+* [Verification Tool](#verification)
+* [Simulation Tool](#simulation)
+* [Optimization Tool](#optimization)
+
 The  central element of  the  DICE  architecture  is  the **Integrated  Development  Environment (IDE)**,where  the  developer  specifies  the  data-intensive  application  using  a  model-driven  engineering approach.  To  support  this  activity,  the  DICE  Eclipse-based  IDE  embeds  the **DICE  UML  profile** which provides   the   stereotypes   and   tagged   values   needed   for   the   specification   of   data-intensive applications in UML.
 
 Following  an  Model-Driven Architecture (MDA)  approach,  models  are  defined  by  the  user  in  a  top-down fashion, stemming from platform-independent specifications of components and architecture (**DICE Platform Independent Models**), through assignment of specific technologies to implement such specifications  (**DICE  Technology  Specific  Models**),  and  finally  to  the  mapping  of  the  application components  into  a  concrete  TOSCA-compliant  deployment  specification  (**DICE Deployment Specific Models**) which can be realised as elaborate UML Diagrams or simple and deployment-specific DDSM images within the DICER stand-alone deployment modelling tool.  Such models  can  be  related  by  DICE  model-to-model  transformations  that  are  automatically  executed  within  the  IDE,  to  reduce  the  amount  of  manual  work  required  from  the user. 
@@ -50,6 +58,15 @@ Throughout the application design, the DICE IDE offers the possibility to automa
 As the developer progressively refines the application model and the application code, s/he is going to periodically commit them to a **repository, i.e., a version control system (vcs)**. In DICE we ensure that every commit increases the **version number** of the application, which is a unique identifier used across tools to keep synchronized models and code. The repository acts as a shared source of models and code across different versions for all the DICE tools that need to access them. The repository resides externally to the IDE and will be accessed through appropriate tools (e.g. SVN, GIT, etc.).
 
 ## Runtime tools
+The runtime tools are as follows:
+* [Monitoring Tool](#monitoring)
+* [Anomaly Detection Tool](#anomaly)
+* [Trace Checking Tool](#trace)
+* [Enhancement Tool](#enhancement)
+* [Quality Testing Tool](#quality)
+* [Configuration Optimization Tool](#configuration)
+* [Fault Injection Tool](#fault)
+
 After  the  initial  prototyping  of  the  application,  the  developer  can request  to  deploy  the  current prototype.  After  an  automatic  commit  of  all  models  and  code  to  the  external  repository,  the **continuous  deployment  tool** retrieves  a  copy  of  both  of  them  from  the  repository,  build  the application, and internally store the outputs and their associated artifacts. The delivery tool then initializes the deployment environment (if not already created), consisting of VMs and software stack, and  deploy  (or  update  the  existing  deployment  of)  the  application.  The  delivery  operation  also connects the DICE **monitoring platform** to the deployed application. The monitoring platform is started and stopped by REST APIs and acquires a pre-defined set of metrics that are continuously stored in a performance data repository.
 
 The **anomaly  detection** and **trace checking** tools also  feature  an  IDE  plugin  and  are  able  to query  the  monitoring  platform  for  relevant  metrics  and  use  them  to  generate  analyses  concerning anomaly  in  performance,  reliability  or  operational  behavior  of  the  application  at  a  given  release version. The anomaly detection tool reasons on the base of black-box and machine-learning models constructed from the monitoring data. Conversely, the trace checking tools are going to analyze the correctness of traces. These analyses are manually invoked by the user from the IDE plugin. Similar to these, the **enhancement tool** is able to automatically annotate the DICE models stored in the repository with statistics on the inferred and recorded monitoring data, in order to help the user to inspect the root-causes of performance or reliability anomalies.
