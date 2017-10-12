@@ -244,9 +244,9 @@ The **quality testing** tools  supports  the  generation  of  test  workloads  t
 | --- | --- |
 | **Short Description** | The Enhancement Tools are the main tool to close the loop between runtime (monitoring data) and design time (models and tools). They feature the correlation between monitoring data to find the existence of different abstractions between design concepts and runtime measurements. They also provide the initial parameters for the Simulation tools and optimization tools from monitoring data and detect the anti-patterns in the application design. | 
 | **Documentation** | <ul><li>https://github.com/dice-project/DICE-Enhancement-FG/wiki</li><li>https://github.com/dice-project/DICE-Enhancement-APR/wiki</li></ul>  | 
-| **Stand-Alone Tutorial** | https://github.com/dice-project/DICE-Enhancement-FG/wiki/Getting-Started </br> https://github.com/dice-project/DICE-Enhancement-APR/wiki/Getting-Started  | 
+| **Stand-Alone Tutorial** | <ul><li>https://github.com/dice-project/DICE-Enhancement-FG/wiki/Getting-Started</li><li>https://github.com/dice-project/DICE-Enhancement-APR/wiki/Getting-Started</li></ul>  | 
 | **Video**| https://www.youtube.com/watch?v=Ii3V4zaIwe4 |
-| **Source code** | https://github.com/dice-project/DICE-Enhancement-FG  https://github.com/dice-project/DICE-Enhancement-APR |
+| **Source code** | <ul><li>https://github.com/dice-project/DICE-Enhancement-FG</li><li>https://github.com/dice-project/DICE-Enhancement-APR</li></ul> |
 | **Licence**| BSD 3-clause  |
 | **Contact**| <ul><li>Chen Li (chen.li1[at]imperial.ac.uk)</li><li>Giuliano Casale (g.casale[at]imperial.ac.uk)</li></ul> |
 
