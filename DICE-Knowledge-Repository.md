@@ -147,7 +147,7 @@ The **quality testing** tools  supports  the  generation  of  test  workloads  t
 | **DICE IDE Execution Tutorial** | https://github.com/dice-project/DICE-Deployment-IDE-Plugin/wiki/Getting-Started |
 | **Video**| https://www.youtube.com/watch?v=xtZnTwN1l4o |
 | **Source code** | https://github.com/dice-project/DICE-Deployment-Service  |
-| **Licence**| BSD 3-clause |
+| **Licence**| Apache 2 |
 | **Contact**| Matej Artac (matej.artac[at]xlab.si) |
 
 <a name="verification"/>
