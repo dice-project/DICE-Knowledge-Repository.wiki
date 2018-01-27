@@ -131,7 +131,7 @@ The **quality testing** tools  supports  the  generation  of  test  workloads  t
 | **Video**| http://tinyurl.com/ls999cn |
 | **Source code** | https://github.com/dice-project/DICER |
 | **Licence**| Dual licensing: BSD-3 + commercial |
-| **Contact**| <ul><li>Damian A. Tamburri (damianandrew.tamburri@polimi.it)</li><li>Michele Guerriero (michele.guerriero@polimi.it)</li><li>Matej Artac (matej.artac@xlab.si)</li></ul> |
+| **Contact**| <ul><li>Damian A. Tamburri (damianandrew.tamburri@polimi.it)</li><li>Michele Guerriero (michele.guerriero@polimi.it)</li><li>Elisabetta Di Nitto (elisabetta.dinitto@polimi.it)</li></ul> |
 
 <a name="delivery"/>
 
