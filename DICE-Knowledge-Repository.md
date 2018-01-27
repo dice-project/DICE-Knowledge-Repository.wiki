@@ -172,10 +172,10 @@ The **quality testing** tools  supports  the  generation  of  test  workloads  t
 | Items | Contents | 
 | --- | --- |
 | **Short Description** | The Simulation Tool is a key component of the DICE Framework. The tool is able to simulate the behavior of a DIA to assess its performance and reliability using a Petri net model. The DIA can be defined both at DPIM level or at DTSM level using a particular technology (e.g., Storm, Spark). The DIA needs to be modelled using the DICE profile. | 
-| **Documentation** | D3.3 - DICE simulation tools - Intermediate version at http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/02/D3.3_DICE-simulation-tools-Intermediate-version.pdf |
+| **Documentation** | D3.4 - DICE simulation tools - Final version at http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/08/D3.4_DICE-simulation-tools-Final-version.pdf |
 | **DICE IDE Execution Tutorial** | https://github.com/dice-project/DICE-Simulation/wiki/Getting-Started |
 | **Stand-Alone Tutorial** | The Simulation tool can also be installed as stand-alone software within Eclipse. For installation see https://github.com/dice-project/DICE-Simulation/wiki/Installation | 
-| **Video**| https://www.youtube.com/watch?v=lZX6IoHgHc0 |
+| **Video**| http://tiny.cc/z1qzay |
 | **Source code** | https://github.com/dice-project/DICE-Simulation  |
 | **Licence**| EPL  |
 | **Contact**| <ul><li>José Merseguer (jmerse[at]unizar.es)</li><li>José-Ignacio Requeno (nrequeno[at]unizar.es)</li><li>Diego Pérez (diegop[at]unizar.es)</li></ul>|
