@@ -93,13 +93,11 @@ The **quality testing** tools  supports  the  generation  of  test  workloads  t
 
 | Items | Contents | 
 | --- | --- |
-| **Short Description** | The DICE Models project is a basic offer of models to explore the core representational means and knowledge manipulation and analysis we are adopting in DICE. DICE models are based on the DICE profile and edited/maintained by means of the DICE IDE. Finally, models are analyzed by means of DICE tools. | 
-| **Documentation** | <ul><li>D2.1 DICE Design and quality abstractions - Initial version http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/02/D2.1_Design-and-quality-abstractions-Initial-version.pdf</li></ul>|
-| **Tutorial** | https://github.com/dice-project/DICE-WikiStats  | 
-| **Video**| http://tinyurl.com/ls999cn |
-| **Source code** | https://github.com/dice-project/DICE-WikiStats |
-| **Licence**|  Open-source |
-| **Contact**| Damian A. Tamburri (damianandrew.tamburri[at]polimi.it) |
+| **Short Description** | The DICE Models project is a basic offer of models to explore the core representational means and knowledge manipulation and analysis we are adopting in DICE. DICE models have been used as a foundation for the design of the DICE profile. |
+| **Documentation** | <ul><li>D2.2 DICE Design and quality abstractions - Final version http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/02/D2.2_Design-and-quality-abstractions-Final-version.pdf</li></ul>|
+| **Source code** | https://github.com/dice-project/DICE-Models |
+| **Licence**|  EPL |
+| **Contact**| <ul><li>Damian A. Tamburri ((damianandrew.tamburri[at]polimi.it))</li><li>Michele Guerriero (michele.guerriero[at]polimi.it)</li></ul> |
 
 
 <a name="tools"/>
