@@ -84,7 +84,7 @@ The **quality testing** tools  supports  the  generation  of  test  workloads  t
 | **Tutorial** | https://github.com/dice-project/DICE-Platform/blob/master/README.md    | 
 | **Video**| https://tinyurl.com/ya7fbrpw |
 | **Source code** | https://github.com/dice-project/DICE-Platform |
-| **Licence**|  Open source |
+| **Licence**|  EPL |
 | **Contact**| <ul><li>Marc Gil (mgil[at]prodevelop.es)</li><li>Christophe Joubert (cjoubert[at]prodevelop.es) </li></ul> |
 
 <a name="models"/>
